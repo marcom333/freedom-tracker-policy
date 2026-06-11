@@ -1,0 +1,56 @@
+Privacy Policy
+
+Last updated: 06/11/2025
+
+1. Overview
+
+This app is designed to work entirely on your device. It does not require account creation and does not collect personal data for marketing or tracking purposes.
+
+2. Data Storage
+
+All user data (such as saved content inside the app) is stored locally on your device only. The app does not upload, share, or sync this data to any external server.
+
+3. Crash Reporting
+
+This app uses Firebase Crashlytics, a service provided by Google, to help identify and fix crashes and improve app stability.
+
+Crashlytics may automatically collect the following information when a crash occurs:
+
+Device model and hardware information
+Android version
+App version
+Crash logs and stack traces
+Approximate device state at time of crash
+
+This data is used only for debugging and improving app stability and is not used to identify individual users.
+
+You can learn more about Firebase Crashlytics here:
+https://firebase.google.com/products/crashlytics
+
+4. Data Sharing
+
+The app does not sell, rent, or share personal data with third parties.
+
+Crash reporting data is processed by Google as part of Firebase services.
+
+5. Internet Usage
+
+The app does not use the internet for user features. Internet access (if present) is only used for crash reporting and technical diagnostics.
+
+6. Security
+
+All data stored within the app remains on the device. The developer takes reasonable steps to protect app data from unauthorized access.
+
+7. Children’s Privacy
+
+This app is not directed at children under 13 and does not knowingly collect personal information from children.
+
+8. Changes to This Policy
+
+This privacy policy may be updated from time to time. Updates will be reflected within the app or its store listing.
+
+9. Contact
+
+If you have questions about this privacy policy, you can contact:
+
+marco.medina.s@outlook.com
